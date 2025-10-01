@@ -1,0 +1,17 @@
+ body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background:lightblue;
+    }
+
+    .contact-form {
+      max-width: 400px;
+      margin: 100px;
+      background: lightblue;
+      padding: 20px;
+      border-radius: 8px;
+  
+    
+    }
+
+  
